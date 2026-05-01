@@ -1,0 +1,1 @@
+When the player dashes, there is a 20% chance that they explode, dealing damage to any enemies in the blast radius. This explosion should be similar to the explosion from the fire weapon augment's climax explosion. The player should not take any damage from this explosion.

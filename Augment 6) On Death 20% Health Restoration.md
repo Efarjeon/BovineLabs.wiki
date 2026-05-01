@@ -1,0 +1,1 @@
+This effect can only be used once per run - when the player dies with this augment, they will restore 20% of their health. When this effect happens, the game world is temporarily frozen for 1.5 seconds and the player is revived at the exact same spot they died in.

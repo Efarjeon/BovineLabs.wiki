@@ -1,0 +1,1 @@
+Pressing LMB after throwing the weapon will teleport the player to the weapon's current location and performs a circular AoE attack. If the button is held down, the circular attack lasts for longer and deals more damage over an extended duration equal to how long the button is held down.
