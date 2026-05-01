@@ -1,0 +1,1 @@
+The player character gains 20% movement speed upon dashing. The player character gains this boost to their movement speed upon the end of the dash - that is to say it should trigger when the dash animation fully ends. The movement speed increase should last for 3 seconds.
