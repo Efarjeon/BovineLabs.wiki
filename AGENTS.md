@@ -43,9 +43,6 @@ gantt
     Hitbox Active (Swing)      :crit, active, a2, after a1, 6s
     Recovery (Follow-through)  :a3, after a2, 24s
 
-    section ECS
-    Apply 3 Elemental Stacks   :active, t1, 18, 6s
-
     section Input
     Movement Locked            :i1, 0, 36s
     Next Combo Buffer (Misc)   :i2, 28, 20s
