@@ -21,4 +21,5 @@ stateDiagram-v2
     end note
     
     Boosted --> Normal: 3 Seconds Elapsed
-```
+
+``````
