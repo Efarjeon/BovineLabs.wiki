@@ -16,7 +16,4 @@ mindmap
                 Input Consumer 1
                 Input Consumer 2
             Input Consumer 3
-
-
-
 ```
